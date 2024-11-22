@@ -5,12 +5,13 @@ Keeping everything on one page is the primary goal of this YU planner. Students 
 
 # Motivation
 YU Planner aims to:
-
-* ### Help students:
-To make their schedules; simplify the process of adding or dropping the course; and enhance their academic success.
-* ### For Professors and Advisors:
-They can efficiently manage the courses; they can view the enrolled students and update the course information.
-* 
+### Help students:
+* To make their schedules; simplify the process of adding or dropping the course.
+* To enhance their academic success.
+### For Professors and Advisors:
+* They can efficiently manage the courses.
+* The advisor can view the enrolled students so the advisor can guide the students more efficiently.
+* Professors can update the course information so the students have a clear idea about the course.
 
 ***
 Testing
