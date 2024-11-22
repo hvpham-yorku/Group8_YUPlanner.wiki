@@ -18,10 +18,25 @@ YU Planner aims to:
 
 **Frontend:** React 
 
-**Backend:** MySQL, Java Sprintboot
+**Backend:** MySQL, Java Spring Boot
 
 **Product Backlog:** Trello
 
+***
+# Features
+
+### 1. Student Profile
+- **View Course List**: Students can view and search for courses by session, department, course code, and course title.
+- **Course Prerequisites and Descriptions**: Check prerequisites and read detailed course descriptions.
+- **Drop/Add Courses**: Students can add or remove courses with a single click.
+- **Schedule**: Students can build, manage, and download their customized schedules.
+
+### 2. Professor Profile
+- Professors can update their personal profile, including courses they teach, office hours, and research programs.
+- students can rate and review professors, helping other students make informed decisions.
+
+### 3. Advisor Profile
+- Advisors can view student profiles, schedules, track degree progress, and provide academic guidance.
 
 ***
 # Contribution
