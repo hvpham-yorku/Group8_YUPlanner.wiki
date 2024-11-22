@@ -50,3 +50,5 @@ We welcome the contributions to YUPlanner! Please feel free to contribute.
 [Release Planning Meeting (RPM.md)](https://github.com/hvpham-yorku/Group8_YUPlanner/blob/main/doc/sprint1/RPM.md)
 
 [Sprint 1](https://github.com/hvpham-yorku/Group8_YUPlanner/blob/main/doc/sprint1/RPM.md)
+
+[CRC Cards and System Architecture ](https://github.com/hvpham-yorku/Group8_YUPlanner/blob/main/doc/sprint1/CRC_Cards_SystemArchitecture.drawio-2.pdf)
