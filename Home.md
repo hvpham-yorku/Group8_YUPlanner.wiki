@@ -22,7 +22,7 @@ YU Planner aims to:
 
 **Backend:** MySQL, Java Spring Boot
 
-**Product Backlog:** Trello
+**Product Backlog:** [Trello](https://trello.com/invite/b/6722a3bddc5fdd4041d8f0d0/ATTIf0466c79f1323d80053025f2b8be5a25C3FE6755/group8)
 
 ***
 # Features
