@@ -15,3 +15,10 @@ The Search Courses page allows students to efficiently filter and search through
 ## Challenges
 
 One challenge was filtering the courses by department first and then the search bar narrowing down the list. Implementing this required combining the backend data with the frontend filtering to ensure clean and efficient results.
+
+## Drop Courses
+
+The Drop Courses page allows students to effectively drop any course that they are no longer taking from the list of courses they are enrolled in. Once the student selects 'Drop' the course is removed from their list of enrolled courses. These features were implemented using the React component library and linked to the sidebar using 'react-router-dom'. The page will later be integrated with the backend SQL data to list all the enrolled courses. 
+
+## Challenges
+One challenge was connecting the 'Drop Courses' feature to the sidebar link for dropping courses. Implanting this required putting it under the 'issues' tab and working on it as a team.  
