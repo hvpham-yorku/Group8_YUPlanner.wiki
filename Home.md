@@ -15,8 +15,11 @@ YU Planner aims to:
 
 ***
 # Technologies Used:
+
 **Frontend:** React 
+
 **Backend:** MySQL, Java Sprintboot
+
 **Product Backlog:** Trello
 
 
