@@ -14,4 +14,9 @@ YU Planner aims to:
 * Professors can update the course information so the students have a clear idea about the course.
 
 ***
-Testing
+# Technologies Used:
+**Frontend:** React 
+**Backend:** MySQL, Java Sprintboot
+**Product Backlog:** Trello
+
+
