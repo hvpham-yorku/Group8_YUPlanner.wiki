@@ -8,10 +8,12 @@ YU Planner aims to:
 ### Help students:
 * To make their schedules; simplify the process of adding or dropping the course.
 * To enhance their academic success.
+* Students can rate the professors and also write down a review according to their experiences. 
 ### For Professors and Advisors:
 * They can efficiently manage the courses.
 * The advisor can view the enrolled students so the advisor can guide the students more efficiently.
 * Professors can update the course information so the students have a clear idea about the course.
+* Professors can read the reviews and view their ratings as well.
 
 ***
 # Technologies Used:
