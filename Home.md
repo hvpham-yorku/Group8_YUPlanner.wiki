@@ -52,3 +52,5 @@ We welcome the contributions to YUPlanner! Please feel free to contribute.
 [Sprint 1](https://github.com/hvpham-yorku/Group8_YUPlanner/blob/main/doc/sprint1/RPM.md)
 
 [CRC Cards and System Architecture ](https://github.com/hvpham-yorku/Group8_YUPlanner/blob/main/doc/sprint1/SystemDesign.pdf)
+
+[Login Page Documentation](https://github.com/hvpham-yorku/Group8_YUPlanner/wiki/Login-Page-Documentation)
