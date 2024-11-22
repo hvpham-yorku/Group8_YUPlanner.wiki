@@ -62,3 +62,5 @@ We welcome the contributions to YUPlanner! Please feel free to contribute.
 [Student Profile Documentation](https://github.com/hvpham-yorku/Group8_YUPlanner/wiki/Student-Profile-Documentation)
 
 [Professor Profile Documentation](https://github.com/hvpham-yorku/Group8_YUPlanner/wiki/Professor-Profile-Page-Documentation)
+
+[Demo](https://www.youtube.com/watch?v=25Xqdr13NMs&feature=youtu.be)
