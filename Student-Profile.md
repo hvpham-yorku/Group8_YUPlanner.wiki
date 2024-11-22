@@ -1,5 +1,7 @@
 # Student Profile
 
+## Overview 
+
 The Student Profile component has a key feature that allows students to choose their services through a navigation menu a sidebar. The sidebar serves as an access point for students to search their courses, drop or add courses, and view their progress. It was developed using React.js, designed to be reusable and responsive to ensure scalability for future updates. The components are integrated with the backend for the student to view their personal profile and ensure that navigation is simple and easy.
 
 ## Challenges
