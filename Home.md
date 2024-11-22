@@ -59,4 +59,4 @@ We welcome the contributions to YUPlanner! Please feel free to contribute.
 
 [Professor Profile](https://github.com/hvpham-yorku/Group8_YUPlanner/wiki/Professor-Profile)
 
-[README.md](https://github.com/hvpham-yorku/Group8_YUPlanner/wiki/README.md)
+[README.md](https://github.com/hvpham-yorku/Group8_YUPlanner/blob/main/README.md)
