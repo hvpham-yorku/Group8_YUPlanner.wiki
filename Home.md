@@ -30,4 +30,3 @@ We welcome the contributions to YUPlanner! Please feel free to contribute.
 ***
 # Documentation Sections
 
-Explore 
