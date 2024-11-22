@@ -1,1 +1,0 @@
-[Release Planning Meeting](https://github.com/hvpham-yorku/Group8_YUPlanner/blob/main/doc/sprint1/RPM.md)
