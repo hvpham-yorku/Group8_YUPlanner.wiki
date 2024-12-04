@@ -67,4 +67,6 @@ We welcome the contributions to YUPlanner! Please feel free to contribute.
 
 [YUPlanner Backend Documentation](https://github.com/hvpham-yorku/Group8_YUPlanner/wiki/YUPlanner-Backend-Documentation)
 
-[Demo](https://www.youtube.com/watch?v=25Xqdr13NMs&feature=youtu.be)
+[Sprint 1 Demo](https://www.youtube.com/watch?v=25Xqdr13NMs&feature=youtu.be)
+[Sprint 2 Demo](https://youtu.be/3GhPyGNPRdU)
+
