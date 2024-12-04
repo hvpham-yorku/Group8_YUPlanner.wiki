@@ -23,7 +23,7 @@ The Drop Courses page allows students to effectively drop any course that they a
 ## Challenges
 One challenge was connecting the 'Drop Courses' feature to the sidebar link for dropping courses. Implanting this required putting it under the 'issues' tab and working on it as a team.  
 
-## View Student Schedule
+## View Student Schedule 
 
 The ‘View Schedule’ page allows students to view their courses in a schedule format. These features were implemented using the React component library. The page will be integrated with the backend mySQL data to deliver the schedule using the list of courses. 
 
@@ -44,3 +44,38 @@ Students can download their schedule as a PDF file for future reference once the
 
 ## Challenges
 One challenge was making sure the downloaded PDF has the correct format of the schedule view. Initially the downloaded PDF displayed text in a vertical format, which was resolved using proper imports such as html2canvas and jsPDF. 
+
+#Course Details
+
+##Overview
+The `CourseDetails` component is used to display detailed information about a specific course, including its sections, instructors, schedule, and location. The component utilizes the `Sidebar` component for navigation and material UI components to render the data in a structured and styled format.
+
+##Components
+
+###CourseDetails
+The `CourseDetails` component is the main component that renders the course details page. It accepts the course code as a URL parameter and displays the corresponding course information. If the course is not found, it displays a “Course not found” message.
+
+###Responsibilities:
+Fetching the `coursecode` from the URL using the `useParams` hook.
+Finding the course from a list of courses based on the backend database.
+Rendering the course details, including course name, description, sections, and instructor.
+Displaying each section’s details such as course type, day, time, duration, campus, and prerequisites.
+Allowing navigation back to the previous page using a “Back” button.
+Providing an “Enroll” button to enroll in the section.
+
+###Sidebar
+The `Sidebar` component is a navigation sidebar that is on the left side of the screen and provides navigation links for various sections of the app.
+
+##Dependencies
+`react-router-dom`: for routing and handling URL parameters.
+`@mui/material`: for UI components for layout, styling, and functionality.
+
+##Challenges
+The challenges that I encountered was connecting the backend to the frontend of this page using MySQL database. Since I have limited experience with using MySQL, I had to teach my self how integrate the database into the frontend design without using hardcoded descriptions.
+
+##Conclusion
+This component provides an interactive and organized way to display detailed information about a specific course and its sections, allowing students to explore course details, check availability, and simulate enrollment in the course.
+
+
+
+
