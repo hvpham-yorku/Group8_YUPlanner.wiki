@@ -41,7 +41,6 @@ export default App;
 
 This setup ensures that the professor's profile page is displayed when the `App` component is rendered. The `ProfessorProfile` component will include the sidebar with navigation links and the main content area with a welcome message and instructions.
 
-## Components
 ## Professor Profile Management:
 
 ### EditProfessorProfile Component:
