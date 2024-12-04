@@ -93,3 +93,27 @@ The `advisorService` class provides methods for saving an advisor and retrieving
 ## Usage
 
 To use these components, ensure that the Spring Boot application is properly configured with the necessary dependencies for Spring Data JPA and other required libraries. The controllers will handle HTTP requests and interact with the service classes, which in turn will perform database operations using the repository interfaces.
+
+## Login Backend
+The login page allows users to sign in and redirects them to the correct page according to whether they are a student or professor. The login page first checks if the user is a student or professor and then fetches the backend to check if the credentials the user inputted is correct. If the credentials are correct they are redirected to the next page depending on which type of user they are. The login page is easy and simple to use for users, whether they are a student or professor. These features were implemented using spring boot so that they were able to access the backend.
+
+## Challenges
+One challenge for me was to correctly check if the user was a student or professor and then fetch the backend to check if the credentials were correct. After testing I was able to resolve the issue and now the user is able to sign in correctly whether they are a student or professor 
+
+## Search Courses Backend
+The search courses allows students to filter and search courses from the database (MySQL). Students are able to view the list of courses in the database and they can use the drop down to filter courses based on department. Users can also search courses based on the name and course code. These features were implemented using spring boot so that they were able to access the backend.
+
+## Challenges
+One challenge I faced was getting the data from the database to show up. To find this issue I needed to use the getAll Get method from the backend to get the courses and display them. After testing I was able to resolve this issue.
+
+## View Courses Backend
+The Course Details page allows students to view information about a course such as their instructor, time, duration etc. Students are able to access the Course Details when they click in a course from the Search Courses page. The SearchCourse and CourseDetails page used a function called param to get the course code from the SearchCourse page to the CourseDetails page. Once the course code was received I used spring boot to access the database and a GET Method which searched the course table to find the course code that matched and get the corresponding course info. Once received the course details would be displayed in a table. To implement this code both react and spring boot were used to connect the backend to the frontend .
+
+## Challenges
+One challenge was getting the param function in the CourseDetails page to get the course code from the search course page, I was constantly getting a fetch 400 error. To resolve this issue I had to change some components in the App.js page.
+
+
+
+
+
+
