@@ -22,3 +22,11 @@ The Drop Courses page allows students to effectively drop any course that they a
 
 ## Challenges
 One challenge was connecting the 'Drop Courses' feature to the sidebar link for dropping courses. Implanting this required putting it under the 'issues' tab and working on it as a team.  
+
+##View Student Schedule
+
+The ‘View Schedule’ page allows students to view their courses in a schedule format. These features were implemented using the React component library. The page will be integrated with the backend mySQL data to deliver the schedule using the list of courses. 
+
+## Challenges
+One challenge was being able to connect the ‘enrol’ button from the ‘Search Courses’ page to ‘View Schedule’ page so that students can directly add courses to their schedule layout. Implementing this required connecting multiple pages from the frontend to ensure results. 
+
