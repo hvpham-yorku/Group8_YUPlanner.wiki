@@ -40,3 +40,20 @@ export default App;
 ```
 
 This setup ensures that the professor's profile page is displayed when the `App` component is rendered. The `ProfessorProfile` component will include the sidebar with navigation links and the main content area with a welcome message and instructions.
+
+## Components
+## Professor Profile Management:
+
+### EditProfessorProfile Component:
+*Displays the professor's current details (fetched from the backend).
+*Allows updates to fields like name, username, password, and courses.
+*Updates are sent via a PUT request to the backend.
+## Course Management:
+
+### ManageCourses Component:
+*Fetches all courses and displays them in a table.
+*Allows adding, editing, and deleting courses using modals (AddCourseModal and EditCourseModal).
+*Interacts with the backend through API endpoints for CRUD operations.
+*ManageCoursesTable Component:
+*Displays a table of courses with action buttons for editing and deleting.
+
